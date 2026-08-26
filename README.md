@@ -1,6 +1,6 @@
-# wrenchapp-site
+# torqapp-site
 
-Marketing site for **Wrench Garage Tool** — landing page, privacy policy, terms, and support.
+Marketing site for **Torq Garage Tool** — landing page, privacy policy, terms, and support.
 
 ## Pages
 
